@@ -2,6 +2,8 @@
 
 Install [Dropshot CLI](https://github.com/jiro-developers/dropshot-cli) with Node.js and FFmpeg. The current build is a release candidate.
 
+[CLI quickstart](https://github.com/jiro-developers/dropshot-cli#quickstart) · [npm package](https://www.npmjs.com/package/@dropshot/cli) · [GitHub Releases](https://github.com/jiro-developers/dropshot-cli/releases)
+
 ```sh
 brew install jiro-developers/tap/dropshot
 dropshot --version
