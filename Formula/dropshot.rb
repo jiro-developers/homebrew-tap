@@ -1,8 +1,8 @@
 class Dropshot < Formula
   desc "Generate and compare images, video and audio with Dropshot AI Studio"
   homepage "https://github.com/jiro-developers/dropshot-cli"
-  url "https://github.com/jiro-developers/dropshot-cli/releases/download/v0.1.0-rc.0/dropshot-cli-0.1.0-rc.0.tgz"
-  sha256 "b5df13c8c894f2a36042b9825526658a56617b46b0a42704ecab5131a41d551d"
+  url "https://github.com/jiro-developers/dropshot-cli/releases/download/v0.1.0-rc.1/dropshot-cli-0.1.0-rc.1.tgz"
+  sha256 "b15eeacff29c11a40c5a50a199e1c2f6685ede6bd4abe745fca20156300f4a9a"
   license "MIT"
 
   livecheck do
@@ -16,7 +16,7 @@ class Dropshot < Formula
   def install
     ENV.prepend_path "PATH", formula_opt_bin("node")
     system "npm", "ci", "--omit=dev", "--ignore-scripts", *std_npm_args(prefix: false)
-    libexec.install Dir["*.js"], "node_modules", "package.json", "SKILL.md", "LICENSE"
+    libexec.install Dir["*.js"], "node_modules", "package.json", "skills", "LICENSE"
     path = "#{formula_opt_bin("node")}:#{formula_opt_bin("ffmpeg")}:$PATH"
     (bin/"dropshot").write_env_script libexec/"cli.js", PATH: path
   end
