@@ -27,3 +27,7 @@ brew untap jiro-developers/tap
 ```
 
 The formula verifies the [release archive](https://github.com/jiro-developers/dropshot-cli/releases) against a pinned SHA-256. [Report security concerns privately](https://github.com/jiro-developers/homebrew-tap/security/advisories/new).
+
+## Contributing
+
+See the [contribution guide](CONTRIBUTING.md) for commit conventions and formula checks.
